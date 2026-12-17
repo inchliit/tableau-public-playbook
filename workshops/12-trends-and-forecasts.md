@@ -18,9 +18,9 @@ A founder is preparing for a yearly meeting and expects three questions. Are we 
 **Trend models** (do this before the forecast)
 
 3. Choose **Analysis > Trend Lines > Show Trend Lines**.
-4. Choose **Analysis > Trend Lines > Edit All Trend Lines…** and pick **Exponential**. Click **OK**, hover over the line, and note the R-Squared.
-5. Edit again. Pick **Polynomial** and set **Degree** to 3. Note the P-value.
-6. Edit again. Go back to **Linear** and untick **Show confidence bands**.
+4. Choose **Analysis > Trend Lines > Edit All Trend Lines…** and pick **Exponential**. Click **OK**, hover over the line, and write down the R-Squared and the P-value.
+5. Edit again. Pick **Polynomial**, set **Degree** to 3 and click **OK**. Write down both numbers again.
+6. Edit again. Go back to **Linear** and make sure **Show confidence bands** is not ticked.
 
 **Forecast**
 
@@ -36,19 +36,24 @@ A founder is preparing for a yearly meeting and expects three questions. Are we 
 
 ![Monthly sales with a trend line and a one-year forecast](../images/12.png)
 
-The picture shows the chart after step 8.
+This is the chart after step 8.
+
+![The same chart without the forecast, with an average line and labels on the lowest and highest months](../images/12-average.png)
+
+This one shows the average line and labels from steps 9 to 11. Here the forecast was turned off first, so the average counts real sales only. With the forecast on, yours is higher.
 
 ## Questions
 
 1. What is the R-Squared of the exponential trend?
 2. What is the P-value of the polynomial trend with degree 3?
-3. Which of these two models fits better, and is it a good fit?
+3. Compare the two R-Squared values. Which model fits better, and is it a good fit?
 
 ## Good to know
 
 - **R-Squared** says how much of the up and down the line explains, from 0 to 1. A **P-value** below 0.05 suggests the trend isn't just chance. A trend can be real and still be a poor guide to any one month.
 - Adding bends to a polynomial never lowers its R-Squared. That doesn't make it better at predicting.
-- The average line includes the forecast months while the forecast is showing. Turn the forecast off to see the average of real sales.
+- **Keep this order.** When you turn the forecast on or off, the average line disappears. Switch the forecast back and the line returns. The labels stay.
+- While the forecast is showing, the trend line and the average line both include the forecast months. To see them for real sales only, turn the forecast off and add the average line again (steps 9 and 10).
 - Tableau may leave out the last month as possibly incomplete, so the forecast can start one month early.
 
-[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops) · Next: [Pie charts on a map](13-pies-on-a-map.md)
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/12) · [All workshops](../README.md#workshops) · Next: [Pie charts on a map](13-pies-on-a-map.md)

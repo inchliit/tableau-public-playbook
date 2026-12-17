@@ -31,4 +31,4 @@ There's no result picture for this one, because your wording and colours will be
 - A title that states the finding helps more than one that names the fields.
 - Keep the background pale. Labels need strong contrast to stay readable on a projector.
 
-[All workshops](../README.md#workshops) · Next: [Calculated fields](07-calculated-fields.md)
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/6) · [All workshops](../README.md#workshops) · Next: [Calculated fields](07-calculated-fields.md)

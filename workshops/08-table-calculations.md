@@ -38,4 +38,4 @@ An analyst is asked whether a quarter was good. That depends on what you compare
 - **The formula alone doesn't decide the result.** `WINDOW_AVG(x)` and `WINDOW_AVG(x, FIRST(), LAST())` mean the same thing. If both rows of your chart are identical, check **Compute Using**.
 - **Try this:** drag **Category** to **Color**. Each category is now compared with its own average, so the labels change.
 
-[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops) · Next: [Scatter plots and motion](09-scatter-and-motion.md)
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/8) · [All workshops](../README.md#workshops) · Next: [Scatter plots and motion](09-scatter-and-motion.md)

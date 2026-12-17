@@ -13,7 +13,7 @@ Three managers keep asking for the same chart with a small change: by product, b
 **First menu**
 
 1. At the top of the Data pane, open the small arrow menu and choose **Create Parameter…**
-2. Name it `Select a Dimension`. Set the data type to **Integer** and allowable values to **List**. Enter:
+2. Name it `Select a Dimension`. Set the data type to **Integer** and allowable values to **List**. Click **Click to add**, type `1` and press **Enter**. Do the same for `2` and `3`. **Display As** first repeats the numbers: double-click each one, delete the number and type the name. You should get:
 
    | Value | Display As |
    |---|---|
@@ -71,6 +71,6 @@ The picture shows Sub-Category and Profit.
 ## Good to know
 
 - A parameter does nothing until a calculation, filter or reference line uses it.
-- `Measure` can't have one number format that suits both dollars and percentages. A title that includes the parameter's name helps the reader.
+- `Measure` can't have one number format that suits both dollars and percentages. Show the current choice in the title instead: double-click the title, click after `<Sheet Name>`, type a colon and a space, then click **Insert** and pick **Parameters.Select a Measure**. The title then changes with the menu.
 
-[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops) · Next: [Dashboard](17-dashboard.md)
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/16) · [All workshops](../README.md#workshops) · Next: [Dashboard](17-dashboard.md)

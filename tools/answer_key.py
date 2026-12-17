@@ -1,7 +1,8 @@
 """Work out the workshop answers for YOUR copy of Superstore.
 
 Tableau republishes Superstore with new dates (and sometimes new column names),
-so the numbers in ANSWER-KEY.md only match the edition they were made from.
+so the app's answers only match the two editions it knows. For teachers and for
+updating content/questions.json when a new edition comes out.
 
 Usage:  pip install -r tools/requirements.txt
         python tools/answer_key.py "path/to/Sample - Superstore.xls"
@@ -60,8 +61,8 @@ def answers(o, returns):
 
     st = o.groupby("State").agg(p=("Profit", "sum"), r=("Returned", "nunique"), s=("Sales", "sum"),
                                 c=("Customer Name", "nunique"))
-    add(2, "Least profitable state", f"{st.p.idxmin()}, {money(st.p.min())}")
-    add(2, "State with the most returned orders", f"{st.r.idxmax()}, {st.r.max()} orders")
+    add(2, "Least profitable state or province", f"{st.p.idxmin()}, {money(st.p.min())}")
+    add(2, "State or province with the most returned orders", f"{st.r.idxmax()}, {st.r.max()} orders")
 
     cu = o.groupby("Customer Name").agg(n=("Order ID", "nunique"), r=("Returned", "nunique"),
                                         p=("Profit", "sum"), s=("Sales", "sum"))
@@ -75,8 +76,9 @@ def answers(o, returns):
     add(5, "Bottom 2 and top 2 by sales", f"bottom: {g.index[0]}, {g.index[1]}; top: {g.index[-1]}, {g.index[-2]}")
     add(5, "Profit ratio for Supplies", f"{ratio(o[o['Group'] == 'Supplies']):.1%}")
 
-    add(7, "State with the fewest customers", f"{st.c.idxmin()}, {st.c.min()}")
-    add(7, "States with at least 100 customers", f"{(st.c >= 100).sum()}")
+    few = st.index[st.c == st.c.min()]
+    add(7, "Fewest customers", f"{', '.join(few)}: {st.c.min()} each" if len(few) > 1 else f"{few[0]}, {st.c.min()}")
+    add(7, "States or provinces with at least 100 customers", f"{(st.c >= 100).sum()}")
     add(7, "Sales goal for Texas", money(st.s["Texas"] * 1.2 if st.c["Texas"] >= 100 else st.s["Texas"] / st.c["Texas"] * 100))
 
     q = o.groupby(["Year", "Quarter"])["Quantity"].sum()
@@ -85,12 +87,12 @@ def answers(o, returns):
     add(8, "Quarter furthest above its own year's average", f"Q{own.idxmax()[1]} {own.idxmax()[0]}, {own.max():+,.0f}")
 
     west = o[o["Region"] == "West"].groupby("State")["Product Name"].nunique()
-    add(9, "West state with only one product", ", ".join(west.index[west == 1]) or "none")
+    add(9, "West states or provinces with only one product", ", ".join(west.index[west == 1]) or "none")
     e = o[(o["Region"] == "East") & (o["Year"] == last)].groupby("Product Name")[["Sales", "Profit"]].sum()
     add(9, f"East, {last}: top product by sales, then by profit",
         f"{e.Sales.idxmax()}, {money(e.Sales.max())}; {e.Profit.idxmax()}, {money(e.Profit.max())}")
 
-    add(10, "Customers with exactly 4 orders", f"{(cu.n == 4).sum()}")
+    add(10, "Customer names with exactly 4 orders", f"{(cu.n == 4).sum()}")
     top = cu.p.idxmax()
     add(10, "Most profitable customer", f"{top}, {money(cu.p[top])}, {cu.n[top]} orders")
 
@@ -110,7 +112,7 @@ def answers(o, returns):
     add(12, "Lowest and highest month", f"{m.idxmin().strftime('%b %Y')}, {money(m.min())}; {m.idxmax().strftime('%b %Y')}, {money(m.max())}")
 
     share = st.s / st.s.sum()
-    add(13, "State with the biggest share of sales", f"{share.idxmax()}, {share.max():.1%}")
+    add(13, "State or province with the biggest share of sales", f"{share.idxmax()}, {share.max():.1%}")
     add(13, "New York, Corporate: profit ratio", f"{ratio(o[(o['State'] == 'New York') & (o['Segment'] == 'Corporate')]):.1%}")
 
     add(14, f"East region sales in {first}", money(o[(o["Region"] == "East") & (o["Year"] == first)]["Sales"].sum()))

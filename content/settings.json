@@ -1,0 +1,4 @@
+{
+  "note": "Where learners' answers are emailed. Each workshop's answers stay off until they are sent. Leave submit_to empty to turn this off and show answers straight away. Run tools/build_app.py after a change.",
+  "submit_to": "jilpalisoc@asklexph.com"
+}

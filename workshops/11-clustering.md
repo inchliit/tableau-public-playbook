@@ -10,7 +10,7 @@ A travel company wants to advertise in a few new countries. Before choosing, it 
 
 ## Build it
 
-1. Open a new workbook, click **Text file** and choose `world_tourism.csv`.
+1. Open Tableau Public. Under **Connect**, click **Text file** and choose `world_tourism.csv`. If Tableau is already open, choose **File > New** and click **Connect to Data** first.
 2. Go to Sheet 1 and double-click **Country**. A map appears. If it doesn't, right-click Country and choose **Geographic Role > Country/Region**.
 3. Set the mark type to **Map**.
 4. Create a calculated field named `Tourism Per Capita`:
@@ -23,8 +23,8 @@ A travel company wants to advertise in a few new countries. Before choosing, it 
    The second line counts population only for years that have a tourism figure, so gaps don't pull the result down.
 
 5. Drag **Population Urban**, **Population 65+ (% of total)** and **Tourism Per Capita** to **Detail**.
-6. Right-click the first two pills and choose **Measure > Average**.
-7. Open the **Analytics** pane, next to the Data pane, and drag **Cluster** onto the map. Close the small window that opens.
+6. Right-click each of the two green **Population** pills and choose **Measure > Average**. Leave the blue **Country** pill as it is.
+7. Open the **Analytics** pane, next to the Data pane, and drag **Cluster** onto the map, or double-click it. Close the small window that opens.
 8. Right-click the **Clusters** pill on the Marks card and choose **Describe Clusters…** to see the averages for each group.
 9. Name the sheet `Clustering` and save as `.twbx`.
 
@@ -44,4 +44,4 @@ There's no single right answer to question 2. A good answer uses numbers from De
 - Your colours and group numbers may differ from the picture. Compare the members, not the colours.
 - Clustering finds groups. It doesn't tell you why they exist or whether they matter.
 
-[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops) · Next: [Trends and forecasts](12-trends-and-forecasts.md)
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/11) · [All workshops](../README.md#workshops) · Next: [Trends and forecasts](12-trends-and-forecasts.md)

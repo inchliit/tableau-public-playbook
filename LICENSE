@@ -9,7 +9,10 @@ Summary:     https://creativecommons.org/licenses/by/4.0/
 Full licence: https://creativecommons.org/licenses/by/4.0/legalcode
 
 Exceptions:
-- Scripts in tools/ are under the MIT License. See tools/LICENSE.
+- Code in tools/, app/ and index.html is under the MIT License. See tools/LICENSE
+  and app/LICENSE. The workshop text inside app/content.js stays under CC BY 4.0.
+- The workshops are based on an earlier classroom exercise set (see README.md).
+  This licence covers only what was written for this project.
 - data/world_tourism.csv is from the World Bank, World Development Indicators,
   also under CC BY 4.0. Credit the World Bank when you reuse it.
 - Map backgrounds in the pictures are (c) Mapbox and (c) OpenStreetMap

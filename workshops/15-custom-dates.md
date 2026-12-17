@@ -10,7 +10,7 @@ A sales lead sends a monthly report. This time the question is different: which 
 
 ## Build it
 
-1. In the Data pane, right-click **Order Date** and choose **Create > Custom Date…**
+1. In the Data pane, right-click **Order Date** and choose **Create > Custom date…**
 2. Set **Detail** to **Month / Year**, keep **Date Part**, and click **OK**. A new field, **Order Date (Month / Year)**, appears.
 3. Drag the new field to **Rows** and **Category** to **Columns**.
 4. Drag **Sales** to **Text**, then again to **Color**.
@@ -36,4 +36,4 @@ The picture shows the table before step 8.
 
 A dark row is a busy month. A row near the top after sorting is a profitable one. They're often different months.
 
-[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops) · Next: [Parameters](16-parameters.md)
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/15) · [All workshops](../README.md#workshops) · Next: [Parameters](16-parameters.md)

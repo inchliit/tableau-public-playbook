@@ -16,7 +16,7 @@ A shop sells furniture, office supplies and technology to home buyers, companies
 4. Drag **Sales** to **Rows**, to the right of Category.
 5. On the Marks card, open the mark type list and choose **Line**.
 6. Drag **Order Date** to **Color**.
-7. Double-click the sheet's tab at the bottom and name it `Annual Sales`.
+7. Double-click the sheet's tab at the bottom and name it `Annual Sales`. Save as `.twbx`.
 
 ![Lines of sales by segment for each category and year](../images/01.png)
 
@@ -31,4 +31,4 @@ A shop sells furniture, office supplies and technology to home buyers, companies
 
 A line suggests movement from one point to the next, but segments have no natural order. Switch the mark type to **Bar** and decide which version is easier to read.
 
-[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops) · Next: [Joins](02-joins.md)
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/1) · [All workshops](../README.md#workshops) · Next: [Joins](02-joins.md)

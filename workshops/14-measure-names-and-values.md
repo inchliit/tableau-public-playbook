@@ -21,12 +21,14 @@ A buyer wants sales, profit, profit ratio and quantity for every product line, b
 
 ![Coloured table of profit, ratio, quantity and sales by product line](../images/14.png)
 
+The picture shows the table before step 7, so all four columns share one colour scale. After step 7, each column has its own.
+
 ## Questions
 
 1. What were total sales in the East region in the first year of your data?
 2. What was the profit ratio for Binders in the Central region in the third year?
 
-**Hint:** drag Region to **Filters** and pick one region. For question 1, also choose **Analysis > Totals > Add All Subtotals**.
+**Hint:** drag Region to **Filters**, below the Measure Names pill, and pick one region. If you drop it on top of that pill, it replaces it. For question 1, also choose **Analysis > Totals > Add All Subtotals**.
 
 ## Good to know
 
@@ -34,4 +36,4 @@ A buyer wants sales, profit, profit ratio and quantity for every product line, b
 - Without separate legends, all the numbers share one scale. Sales are so much larger than ratios that every ratio gets the same colour.
 - Don't average ratios. Tableau's subtotal divides total profit by total sales, which is what you want.
 
-[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops) · Next: [Custom dates](15-custom-dates.md)
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/14) · [All workshops](../README.md#workshops) · Next: [Custom dates](15-custom-dates.md)

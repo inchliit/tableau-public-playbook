@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tableau Public Playbook</title>
+<meta name="description" content="Learn Tableau for free with 18 hands-on workshops for Tableau Public. Tick off steps, copy formulas, compare your charts, and send in your answers.">
+<meta property="og:title" content="Tableau Public Playbook">
+<meta property="og:description" content="18 hands-on workshops for the free Tableau Public app.">
+<meta property="og:image" content="https://inchliit.github.io/tableau-public-playbook/images/17.png">
+<link rel="icon" href="app/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the workshop</a>
+<header class="bar">
+  <button type="button" id="menu" aria-expanded="false" aria-controls="side">Workshops</button>
+  <span id="where">Tableau Public Playbook</span>
+</header>
+<div id="shade" hidden></div>
+<nav id="side" aria-label="Workshops">
+  <a class="brand" href="#/">Tableau Public Playbook</a>
+  <p class="overall"><span class="track"><span id="fill"></span></span><span id="tally"></span></p>
+  <label class="find"><span>Find a topic</span><input id="find" type="search" placeholder="joins, map, COUNTD…" autocomplete="off"></label>
+  <div id="list"></div>
+</nav>
+<main id="main" tabindex="-1"><noscript><p>This page needs JavaScript. You can also read the <a href="https://github.com/inchliit/tableau-public-playbook">workshops on GitHub</a>.</p></noscript></main>
+<dialog id="big" aria-label="Larger picture"><form method="dialog"><button type="submit">Close</button></form><div><img alt=""></div></dialog>
+<dialog id="mail" aria-labelledby="mail-title"><form method="dialog"><button type="submit">Close</button></form><div>
+  <h2 id="mail-title"></h2>
+  <p id="mail-note"></p>
+  <label for="who">Your name</label><input id="who" type="text" autocomplete="name" maxlength="80">
+  <p id="who-error" class="no" role="alert"></p>
+  <p>This goes to <strong id="to"></strong>. You don't need to wait for a reply: the right answers turn on here.</p>
+  <pre id="letter" tabindex="0" aria-label="Your message"></pre>
+  <p class="routes"><button type="button" data-by="app">Open in my email app</button><button type="button" data-by="gmail">Open in Gmail</button><button type="button" data-by="copy">Copy the message</button><button type="button" data-by="file">Save as a file</button></p>
+  <p id="mail-next" role="status"></p>
+  <p><button type="button" id="sent" class="go" hidden>I sent it, show the answers</button></p>
+</div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app/content.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>

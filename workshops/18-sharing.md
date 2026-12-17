@@ -6,7 +6,7 @@
 
 ## The situation
 
-A client wants your dashboard, the numbers behind one chart, and a picture for their slides. They don't have Tableau.
+A community group wants your dashboard, the numbers behind one chart, and a picture for their slides. They don't have Tableau.
 
 ## What works in Tableau Public
 
@@ -15,7 +15,7 @@ Export is where the free app differs most from paid Tableau. If your course tell
 | You want | Paid Tableau | Tableau Public 2024.2 | Do this instead |
 |---|---|---|---|
 | A picture | Worksheet > Export > Image | Greyed out | Take a screenshot |
-| A table for Excel | Worksheet > Copy > Crosstab | Greyed out | Duplicate as Crosstab, or export the source to CSV |
+| A table for Excel | Worksheet > Copy > Crosstab | Greyed out | Export the source to CSV and add up the totals in Excel |
 | An Access file | Worksheet > Export > Data | Greyed out | Export the source to CSV |
 | A PDF | File > Print to PDF | Not in the menu | Print your screenshots to PDF |
 | PowerPoint | File > Export as PowerPoint | Not in the menu | Paste your screenshots into slides |
@@ -31,12 +31,12 @@ Export is where the free app differs most from paid Tableau. If your course tell
 
 **2. The numbers**
 
-3. Go to `Region and State Analysis` and choose **Worksheet > Duplicate as Crosstab**. You get the same data as a table.
-4. For the full data, go to the **Data Source** page and choose **Data > Export Data to CSV**. Excel opens the file.
+3. Go to `Region and State Analysis` and choose **Worksheet > Duplicate as Crosstab**. Click the new tab, `Region and State Analysis (2)`, to see the same data as a table. It stays inside Tableau, so take a screenshot to share it.
+4. For the full data, go to the **Data Source** page and choose **Data > Export Data to CSV > Orders…** Save the file, then open it in Excel. It holds every order line, not only the chart's totals.
 
 **3. The workbook**
 
-5. Choose **File > Export Packaged Workbook…** The `.twbx` holds the charts and the data. Anyone with Tableau Public can open it.
+5. Click any sheet tab to leave the **Data Source** page. Then choose **File > Export Packaged Workbook…** The `.twbx` holds the charts and the data. Anyone with Tableau Public can open it.
 
 **4. A web link (optional)**
 
@@ -50,13 +50,17 @@ Export is where the free app differs most from paid Tableau. If your course tell
 > - Hiding a viz removes it from your profile, but anyone with the link can still see it.
 > - Hiding a column on your chart doesn't remove it from the data. Delete private columns *before* you connect.
 >
+> Tableau also says that the Public edition is [not for commercial use](https://help.tableau.com/current/pro/desktop/en-us/desktop_comparison.htm). For paid work or private data, look at Tableau Desktop Free Edition or a paid licence.
+>
 > Tableau's [FAQ](https://help.tableau.com/current/pro/desktop/en-us/public_faq.htm) covers these settings.
 
 ## Questions
 
-1. Your client has no Tableau and the data is confidential. Which of the four options can you use safely?
+1. The group has no Tableau, and they may see the chart but not the full data. Which of the four options can you use safely?
 2. Your Excel file changes next week. Does your published viz change too?
 
-[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops)
+**Hint for question 2:** Tableau Public keeps a copy of your data from the moment you publish.
+
+[Send your answers in the app](https://inchliit.github.io/tableau-public-playbook/#/18) · [All workshops](../README.md#workshops)
 
 You've finished. The best next step is to repeat Workshop 17 with data you care about.
