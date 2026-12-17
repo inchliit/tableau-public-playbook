@@ -27,7 +27,7 @@ A product manager suspects a few products bring in a lot of sales but lose money
 1. In the West region, which states or provinces have sold only one product?
 2. In the East region, in the last year of your data, which product had the highest sales? Which had the highest profit?
 
-**Hint for question 1:** make a new sheet. Drag Region to **Filters** and tick only West. Put State/Province on Rows. Hold down the **right** mouse button, drag Product Name to Columns and choose **CNTD(Product Name)**, the distinct count.
+**Hint for question 1:** make a new sheet. Drag Region to **Filters** and tick only West. Put State/Province on Rows. Hold down the **right** mouse button, drag Product Name to Columns and choose **CNTD(Product Name)**, the distinct count. Then click **Label** and tick **Show mark labels**: a bar of 1 is too short to see.
 
 ## Good to know
 

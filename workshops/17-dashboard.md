@@ -34,8 +34,8 @@ An executive has five minutes. They want to see which states earn or lose money,
 
 **The dashboard**
 
-14. Choose **Dashboard > New Dashboard**. On the left, click the box under **Size**, change **Range** to **Automatic**, and tick **Show dashboard title** at the bottom.
-15. Drag the three sheets onto the page: map at top left, combination chart below it, detail on the right. Drop the detail at the far right edge, when the grey area covers the full height.
+14. Choose **Dashboard > New Dashboard**. On the left, click the box under **Size**, change **Range** to **Automatic**, and tick **Show dashboard title** at the bottom of the left panel. On a small screen, scroll that panel down.
+15. Drag the three sheets onto the page: map at top left, combination chart below it, detail on the right. Drop the detail at the far right edge, when the grey area covers the full height. If its labels are cut off or overlap the bars, click the small arrow beside **Layout** to hide the left panel. Then click an empty spot in the detail chart and drag its left edge a little to the left.
 16. Choose **Dashboard > Actions…**, then **Add Action > Filter…**
     - Name: `Select to Filter`
     - Source sheet: only **Region and State Analysis**

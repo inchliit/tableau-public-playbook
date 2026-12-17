@@ -4,7 +4,7 @@ You do this once. It gives you a starter workbook that most of the workshops use
 
 ## 1. Install Tableau Public
 
-Download it from [public.tableau.com](https://public.tableau.com) and install it. You need an account only if you want to publish. Tableau says this edition is [not for commercial use](https://help.tableau.com/current/pro/desktop/en-us/desktop_comparison.htm), so it's for learning and public projects.
+Go to [public.tableau.com](https://public.tableau.com), open **Create** at the top and choose **Tableau Desktop Public Edition**. That's the free app. Download and install it. You need an account only if you want to publish. Tableau says this edition is [not for commercial use](https://help.tableau.com/current/pro/desktop/en-us/desktop_comparison.htm), so it's for learning and public projects.
 
 Use version 2024.2 or later. Tableau has a page about [saving to your own computer](https://www.tableau.com/blog/local-file-save-tableau-desktop-public-edition).
 

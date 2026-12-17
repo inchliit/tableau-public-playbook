@@ -85,12 +85,14 @@
       <p class="links">${q.hint ? '<button type="button" class="plain hint" aria-expanded="false">Show hint</button>' : ''}${on ? `<button type="button" class="plain show" aria-expanded="false">${isOpen(a) ? 'Show a sample answer' : 'Show answer'}</button>` : ''}</p>
       ${q.hint ? `<div class="tip" hidden>${q.hint}</div>` : ''}<div class="say" role="status"></div></li>`;
   }
+  const offText = n => `<strong>Answers are off.</strong> ${complete(n) && state.mailed[n] === wrote(n) ? 'Already sent your email? Click the button below, then click <strong>I sent it, show the answers</strong>.' : 'Answer every question, then email them to turn on the right answers for this workshop.'}${lost()}`;
+  const refreshOff = () => { const p = $('.send:not(.on) p'); if (p) p.innerHTML = offText(route()); };
   function sendBox(n) {
     if (!P.submitTo) return '';
     const all = '<a href="#/answers">See all my answers</a>';
     return state.sent[n]
       ? `<div class="send on"><p><strong>Answers are on.</strong> You sent yours on ${esc(state.sent[n].on)}. You can keep trying here; what you sent stays the same.</p><p><button type="button" class="plain" data-mail="${n}">Send it again</button> ${all}</p></div>`
-      : `<div class="send"><p><strong>Answers are off.</strong> Answer every question, then email them to turn on the right answers for this workshop.${lost()}</p><p><button type="button" class="go" data-mail="${n}">Email my answers</button> ${all}</p></div>`;
+      : `<div class="send"><p>${offText(n)}</p><p><button type="button" class="go" data-mail="${n}">Email my answers</button> ${all}</p></div>`;
   }
   const reply = (ok, a) => `<p class="${ok ? 'yes' : 'told'}">${ok ? '<strong>Correct.</strong> ' : ''}${esc(a.a)}</p>`;
 
@@ -110,7 +112,7 @@
 
   function answers() {
     const some = P.workshops.filter(w => answered(w.n));
-    const state_ = w => state.sent[w.n] ? `Sent ${esc(state.sent[w.n].on)}` : complete(w.n) ? (P.submitTo ? 'Ready to send' : 'All answered') : `${answered(w.n)} of ${w.questions.length} answered`;
+    const state_ = w => state.sent[w.n] ? `Sent ${esc(state.sent[w.n].on)}. Open it to see the right answers` : complete(w.n) ? (P.submitTo ? 'Ready to send' : 'All answered') : `${answered(w.n)} of ${w.questions.length} answered`;
     return `<header class="top"><p>Your work</p><h1 tabindex="-1">My answers</h1></header>
       <p>Your answers to every workshop, in one place. ${P.submitTo ? 'For a workshop you\u2019ve sent, this shows what you sent, not later changes. Compile it into one email, or send each workshop from its own page. A workshop\u2019s right answers turn on once you\u2019ve emailed all of its answers.' : 'Compile it into one message or file.'}${lost()}</p>
       <p class="do"><button type="button" class="go" data-mail="all"${some.length ? '' : ' disabled'}>Compile my answers</button>${some.length ? '' : ' <span>Type an answer in any workshop first.</span>'}</p>
@@ -245,7 +247,7 @@
   let toastTimer;
   function toast(text, undo) {
     const t = $('#toast'); t.textContent = text; t.classList.add('up');
-    if (undo) { const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Undo'; b.onclick = () => { undo(); t.classList.remove('up'); }; t.append(b); }
+    if (undo) { const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Undo'; b.onclick = () => { undo(); t.classList.remove('up'); }; t.append(b); b.focus({ preventScroll: true }); }
     clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('up'), undo ? 9000 : 2500);
   }
   async function copy(text) {
@@ -293,8 +295,9 @@
   $('#main').addEventListener('input', e => {
     const li = e.target.closest('.ask'); if (!li) return;
     state.answers[`${route()}.${li.dataset.q}`] = e.target.value; save();
-    if (!answersOn(route())) $('.say', li).innerHTML = '';
+    if (!answersOn(route())) { $('.say', li).innerHTML = ''; refreshOff(); }
   });
+  $('#mail').addEventListener('close', refreshOff);
   $('#who').addEventListener('input', e => { state.name = e.target.value; save(); $('#who-error').textContent = ''; $('#letter').textContent = letter(); });
   $('#mail').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.by) sendBy(b.dataset.by); else if (b.id === 'sent') confirmSent(); });
   $('#main').addEventListener('change', e => { if (e.target.id === 'file') { state.file = e.target.value; save(); const y = scrollY; draw(false); scrollTo(0, y); $('#file').focus({ preventScroll: true }); toast(`Answers now match the ${state.file === 'new' ? 'current' : 'older'} file.`); } });
@@ -305,12 +308,13 @@
   addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('open')) { drawer(false); $('#menu').focus(); } });
   $('#big').addEventListener('click', e => { if (e.target.id === 'big') e.target.close(); });
   matchMedia('(max-width:900px)').addEventListener('change', () => drawer(false));
-  const shown = () => JSON.stringify([state.sent, state.answers, state.file]);
+  const shown = () => JSON.stringify([state.sent, state.answers, state.file, state.steps]);
   addEventListener('storage', e => { if (e.key === KEY && e.newValue) { try {
     const was = shown(), y = scrollY; state = { ...blank(), ...JSON.parse(e.newValue) };
     if (was === shown() || $('dialog[open]')) { dress(); sidebar(); } else { draw(false); scrollTo(0, y); }  // the same playbook is open in another tab
   } catch { /* ignore */ } } });
   $('.skip').addEventListener('click', e => { e.preventDefault(); $('#main').focus(); });
-  addEventListener('hashchange', () => draw());
+  document.addEventListener('click', e => { if (e.target.closest('a[href^="#/"]')) history.replaceState({ y: scrollY }, ''); });  // so Back returns to the same spot
+  addEventListener('hashchange', () => { draw(); if (history.state && history.state.y) scrollTo(0, history.state.y); });
   draw(false);
 })();

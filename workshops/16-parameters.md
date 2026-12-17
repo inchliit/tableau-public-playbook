@@ -13,7 +13,7 @@ Three managers keep asking for the same chart with a small change: by product, b
 **First menu**
 
 1. At the top of the Data pane, open the small arrow menu and choose **Create Parameter…**
-2. Name it `Select a Dimension`. Set the data type to **Integer** and allowable values to **List**. Click **Click to add**, type `1` and press **Enter**. Do the same for `2` and `3`. **Display As** first repeats the numbers: double-click each one, delete the number and type the name. You should get:
+2. Name it `Select a Dimension`. Set the data type to **Integer** and allowable values to **List**. Click **Click to add**, type `1` and press **Enter**, then enter `2` and `3` the same way. **Display As** first repeats the numbers: double-click each one, delete the number and type the name. You should get:
 
    | Value | Display As |
    |---|---|

@@ -67,7 +67,7 @@ python tools/build_app.py
 To host your own copy:
 
 1. Fork this project and put your own email address in `content/settings.json`. Leave it empty to show answers without emailing.
-2. Replace `inchliit.github.io/tableau-public-playbook` with your own site's address in `README.md`, `index.html` and every file in `workshops/`. Otherwise those links open this copy, and answers sent from here come to us.
+2. Replace `inchliit.github.io/tableau-public-playbook` with your own site's address in `README.md`, `index.html` and every file in `workshops/`. Otherwise those links open this copy, and answers sent from here come to us. Also change `REPO` in `tools/build_app.py` to your project's address, so problem reports come to you.
 3. Rebuild, commit everything including `app/content.js`, and turn on GitHub Pages for the `main` branch.
 
 **If you teach with it:** the learner's own email app sends the message, and the app then asks them to confirm. It can't see whether the email was really sent, and anyone who searches this public project can find the answers. Treat the lock as a reminder to try first, not as exam security.

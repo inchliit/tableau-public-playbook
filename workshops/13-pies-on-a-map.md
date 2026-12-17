@@ -14,7 +14,7 @@ A regional manager wants one map that answers two things: how big is each state,
 2. Drag **Region** to **Color**.
 3. Hold **Ctrl** (Mac: **Command**) and drag the **Latitude (generated)** pill on Rows to the right, so there are two. You get two maps.
 4. On the Marks card, open the **second** Latitude section. Set its mark type to **Pie** and remove **Region** from it.
-5. Drag **Segment** to **Color** and **Sales** to **Size** in that same section. Then click **Color > Edit Colors…**, choose a different palette from the list, click **Assign Palette** and then **OK**. Now the slices don't blend into the region colours.
+5. Drag **Segment** to **Color** and **Sales** to **Size** in that same section. Then click **Color > Edit Colors…**, choose **Seattle Grays** from the palette list, click **Assign Palette** and then **OK**. Grey slices don't blend into the region colours. The first few palettes in the list use the same blue and orange as the map.
 6. Right-click the **Sales** pill and choose **Quick Table Calculation > Percent of Total**.
 7. Right-click the second Latitude pill on Rows and choose **Dual Axis**. The pies now sit on the map.
 8. Click **Size** and make the pies larger.
