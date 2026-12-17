@@ -1,0 +1,9 @@
+*.twb
+*.twbx
+*.hyper
+*.xls
+*.xlsx
+__pycache__/
+.venv/
+.env
+.env.*

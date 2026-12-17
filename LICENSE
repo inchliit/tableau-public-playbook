@@ -1,0 +1,18 @@
+Tableau Public Playbook
+Copyright (c) 2026 inchliit
+
+The text, pictures and made-up data in this project are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+You may share and adapt them, including commercially, if you give credit.
+
+Summary:     https://creativecommons.org/licenses/by/4.0/
+Full licence: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exceptions:
+- Scripts in tools/ are under the MIT License. See tools/LICENSE.
+- data/world_tourism.csv is from the World Bank, World Development Indicators,
+  also under CC BY 4.0. Credit the World Bank when you reuse it.
+- Map backgrounds in the pictures are (c) Mapbox and (c) OpenStreetMap
+  contributors, and remain under their own terms.
+- Tableau and Superstore belong to Tableau Software, LLC, a Salesforce company.
+  The Tableau interface appears in the pictures for teaching only.

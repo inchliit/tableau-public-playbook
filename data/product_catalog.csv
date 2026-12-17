@@ -1,0 +1,12 @@
+Category ID,Category Name,Department ID,Department Name
+1,Laptops,1,Electronics
+2,Tablets,1,Electronics
+3,Cameras,1,Electronics
+4,Phones,1,Electronics
+5,Headphones,1,Electronics
+6,Coffee & Tea,2,Grocery
+7,Snacks,2,Grocery
+8,Fresh Produce,2,Grocery
+9,Menswear,3,Clothing
+10,Womenswear,3,Clothing
+11,Footwear,3,Clothing

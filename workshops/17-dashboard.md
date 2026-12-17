@@ -1,0 +1,65 @@
+# Workshop 17: Dashboard
+
+**Goal:** put three charts on one page, so that clicking one filters the others.
+**Use:** `superstore-starter.twbx`
+
+## The situation
+
+An executive has five minutes. They want to see which states earn or lose money, click one, and find out which products are behind it.
+
+## Build it
+
+**Sheet 1: the detail**
+
+1. Drag **Region** and **State** to **Rows**.
+2. Drag **Sales**, **Profit** and **Profit Ratio** to **Columns**.
+3. On the **All** section of the Marks card, drag **Region** to **Color** and turn on mark labels.
+4. Name the sheet `Region and State Analysis`.
+
+**Sheet 2: the map**
+
+5. On a new sheet, double-click **State**.
+6. Drag **Sales** to **Color** and **Profit** to **Size**.
+7. Click **Color > Edit Colors…** and choose **Orange-Blue Diverging**.
+8. Name the sheet `Profit by State`.
+
+**Sheet 3: the combination chart**
+
+9. On a new sheet, drag **Sub-Category** to **Columns**, then **Sales** and **Profit** to **Rows**.
+10. Right-click the **Profit** pill and choose **Dual Axis**.
+11. Right-click the Profit axis on the right and choose **Synchronize Axis**.
+12. On the Marks card, set **Sales** to **Bar** and **Profit** to **Line**.
+13. In the **All** section, drag **Category** to **Tooltip**.
+14. Name the sheet `Sales and Profit by Subcategory`.
+
+**The dashboard**
+
+15. Choose **Dashboard > New Dashboard**. On the left, set **Size** to **Automatic** and tick **Show dashboard title**.
+16. Drag the three sheets onto the page: map at top left, combination chart below it, detail on the right.
+17. Choose **Dashboard > Actions…**, then **Add Action > Filter…**
+    - Name: `Select to Filter`
+    - Source sheet: only **Region and State Analysis**
+    - Run action on: **Select**
+    - Target sheets: untick **Region and State Analysis**
+18. Click a state in the detail chart. The other two charts change. Click it again to clear.
+19. Name it `Sales and Profit Analysis` and **save as `workshop-17.twbx`**. Workshop 18 uses it.
+
+![Dashboard with a map, a combination chart and a detailed bar chart](../images/17.png)
+
+The picture uses a fixed size and leaves out the dashboard title.
+
+## Questions
+
+1. What is the total profit of the Central region?
+2. In the South region, which sub-category has the lowest sales?
+
+**Hint for question 1:** on `Region and State Analysis`, choose **Analysis > Totals > Add All Subtotals**.
+**Hint for question 2:** on the dashboard, click the word **South** in the detail chart.
+
+## Good to know
+
+- Synchronize the axes whenever both use the same unit. Otherwise a small profit can look as tall as large sales.
+- On the map, states that lost money get the *smallest* circles, so big losses are easy to miss. Try swapping Color and Size.
+- **Automatic** size fills any screen. For a published dashboard, a fixed size keeps your layout intact.
+
+[Answers](../ANSWER-KEY.md) · [All workshops](../README.md#workshops) · Next: [Sharing your work](18-sharing.md)

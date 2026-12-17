@@ -1,0 +1,265 @@
+Product Group,Dept ID,Item,Vendor,Vendor Item Price
+Laptops,1,Laptops item 1,Vendor A,618.46
+Laptops,1,Laptops item 1,Vendor B,594.66
+Laptops,1,Laptops item 1,Vendor C,584.71
+Laptops,1,Laptops item 1,Vendor D,605.94
+Laptops,1,Laptops item 2,Vendor A,926.6
+Laptops,1,Laptops item 2,Vendor B,924.21
+Laptops,1,Laptops item 2,Vendor C,902.61
+Laptops,1,Laptops item 2,Vendor D,901.41
+Laptops,1,Laptops item 3,Vendor A,1108.77
+Laptops,1,Laptops item 3,Vendor B,1156.4
+Laptops,1,Laptops item 3,Vendor C,1171.67
+Laptops,1,Laptops item 3,Vendor D,1182.37
+Laptops,1,Laptops item 4,Vendor A,1348.0
+Laptops,1,Laptops item 4,Vendor B,1348.47
+Laptops,1,Laptops item 4,Vendor C,1431.58
+Laptops,1,Laptops item 4,Vendor D,1404.97
+Laptops,1,Laptops item 5,Vendor A,641.31
+Laptops,1,Laptops item 5,Vendor B,656.05
+Laptops,1,Laptops item 5,Vendor C,653.23
+Laptops,1,Laptops item 5,Vendor D,606.53
+Laptops,1,Laptops item 6,Vendor A,684.82
+Laptops,1,Laptops item 6,Vendor B,769.47
+Laptops,1,Laptops item 6,Vendor C,703.5
+Laptops,1,Laptops item 6,Vendor D,747.76
+Tablets,1,Tablets item 1,Vendor A,421.35
+Tablets,1,Tablets item 1,Vendor B,418.01
+Tablets,1,Tablets item 1,Vendor C,432.95
+Tablets,1,Tablets item 1,Vendor D,421.67
+Tablets,1,Tablets item 2,Vendor A,298.92
+Tablets,1,Tablets item 2,Vendor B,312.55
+Tablets,1,Tablets item 2,Vendor C,329.31
+Tablets,1,Tablets item 2,Vendor D,300.06
+Tablets,1,Tablets item 3,Vendor A,488.5
+Tablets,1,Tablets item 3,Vendor B,461.32
+Tablets,1,Tablets item 3,Vendor C,464.01
+Tablets,1,Tablets item 3,Vendor D,491.68
+Tablets,1,Tablets item 4,Vendor A,368.12
+Tablets,1,Tablets item 4,Vendor B,371.4
+Tablets,1,Tablets item 4,Vendor C,354.46
+Tablets,1,Tablets item 4,Vendor D,381.41
+Tablets,1,Tablets item 5,Vendor A,440.69
+Tablets,1,Tablets item 5,Vendor B,430.44
+Tablets,1,Tablets item 5,Vendor C,455.3
+Tablets,1,Tablets item 5,Vendor D,455.95
+Tablets,1,Tablets item 6,Vendor A,399.02
+Tablets,1,Tablets item 6,Vendor B,402.01
+Tablets,1,Tablets item 6,Vendor C,402.22
+Tablets,1,Tablets item 6,Vendor D,398.53
+Cameras,1,Cameras item 1,Vendor A,730.57
+Cameras,1,Cameras item 1,Vendor B,700.96
+Cameras,1,Cameras item 1,Vendor C,762.57
+Cameras,1,Cameras item 1,Vendor D,738.1
+Cameras,1,Cameras item 2,Vendor A,862.05
+Cameras,1,Cameras item 2,Vendor B,848.45
+Cameras,1,Cameras item 2,Vendor C,833.03
+Cameras,1,Cameras item 2,Vendor D,878.66
+Cameras,1,Cameras item 3,Vendor A,363.77
+Cameras,1,Cameras item 3,Vendor B,372.09
+Cameras,1,Cameras item 3,Vendor C,354.76
+Cameras,1,Cameras item 3,Vendor D,369.23
+Cameras,1,Cameras item 4,Vendor A,386.65
+Cameras,1,Cameras item 4,Vendor B,379.84
+Cameras,1,Cameras item 4,Vendor C,385.75
+Cameras,1,Cameras item 4,Vendor D,400.04
+Cameras,1,Cameras item 5,Vendor A,356.3
+Cameras,1,Cameras item 5,Vendor B,378.43
+Cameras,1,Cameras item 5,Vendor C,354.68
+Cameras,1,Cameras item 5,Vendor D,347.04
+Cameras,1,Cameras item 6,Vendor A,980.76
+Cameras,1,Cameras item 6,Vendor B,919.51
+Cameras,1,Cameras item 6,Vendor C,984.29
+Cameras,1,Cameras item 6,Vendor D,934.48
+Phones,1,Phones item 1,Vendor A,278.22
+Phones,1,Phones item 1,Vendor B,275.41
+Phones,1,Phones item 1,Vendor C,268.08
+Phones,1,Phones item 1,Vendor D,270.94
+Phones,1,Phones item 2,Vendor A,560.63
+Phones,1,Phones item 2,Vendor B,536.45
+Phones,1,Phones item 2,Vendor C,581.57
+Phones,1,Phones item 2,Vendor D,581.69
+Phones,1,Phones item 3,Vendor A,456.95
+Phones,1,Phones item 3,Vendor B,468.41
+Phones,1,Phones item 3,Vendor C,460.72
+Phones,1,Phones item 3,Vendor D,457.58
+Phones,1,Phones item 4,Vendor A,837.14
+Phones,1,Phones item 4,Vendor B,764.9
+Phones,1,Phones item 4,Vendor C,766.94
+Phones,1,Phones item 4,Vendor D,825.61
+Phones,1,Phones item 5,Vendor A,882.39
+Phones,1,Phones item 5,Vendor B,837.74
+Phones,1,Phones item 5,Vendor C,813.18
+Phones,1,Phones item 5,Vendor D,892.4
+Phones,1,Phones item 6,Vendor A,864.31
+Phones,1,Phones item 6,Vendor B,862.03
+Phones,1,Phones item 6,Vendor C,885.85
+Phones,1,Phones item 6,Vendor D,840.68
+Headphones,1,Headphones item 1,Vendor A,281.8
+Headphones,1,Headphones item 1,Vendor B,275.33
+Headphones,1,Headphones item 1,Vendor C,301.89
+Headphones,1,Headphones item 1,Vendor D,296.99
+Headphones,1,Headphones item 2,Vendor A,240.81
+Headphones,1,Headphones item 2,Vendor B,245.95
+Headphones,1,Headphones item 2,Vendor C,254.63
+Headphones,1,Headphones item 2,Vendor D,238.82
+Headphones,1,Headphones item 3,Vendor A,120.09
+Headphones,1,Headphones item 3,Vendor B,124.84
+Headphones,1,Headphones item 3,Vendor C,121.74
+Headphones,1,Headphones item 3,Vendor D,117.15
+Headphones,1,Headphones item 4,Vendor A,141.47
+Headphones,1,Headphones item 4,Vendor B,145.35
+Headphones,1,Headphones item 4,Vendor C,149.66
+Headphones,1,Headphones item 4,Vendor D,132.97
+Headphones,1,Headphones item 5,Vendor A,299.26
+Headphones,1,Headphones item 5,Vendor B,273.03
+Headphones,1,Headphones item 5,Vendor C,280.33
+Headphones,1,Headphones item 5,Vendor D,280.93
+Headphones,1,Headphones item 6,Vendor A,82.93
+Headphones,1,Headphones item 6,Vendor B,82.66
+Headphones,1,Headphones item 6,Vendor C,88.26
+Headphones,1,Headphones item 6,Vendor D,85.79
+Coffee & Tea,2,Coffee & Tea item 1,Vendor A,6.84
+Coffee & Tea,2,Coffee & Tea item 1,Vendor B,6.83
+Coffee & Tea,2,Coffee & Tea item 1,Vendor C,6.38
+Coffee & Tea,2,Coffee & Tea item 1,Vendor D,6.83
+Coffee & Tea,2,Coffee & Tea item 2,Vendor A,22.7
+Coffee & Tea,2,Coffee & Tea item 2,Vendor B,21.5
+Coffee & Tea,2,Coffee & Tea item 2,Vendor C,23.18
+Coffee & Tea,2,Coffee & Tea item 2,Vendor D,23.63
+Coffee & Tea,2,Coffee & Tea item 3,Vendor A,26.65
+Coffee & Tea,2,Coffee & Tea item 3,Vendor B,24.26
+Coffee & Tea,2,Coffee & Tea item 3,Vendor C,26.73
+Coffee & Tea,2,Coffee & Tea item 3,Vendor D,24.05
+Coffee & Tea,2,Coffee & Tea item 4,Vendor A,12.79
+Coffee & Tea,2,Coffee & Tea item 4,Vendor B,12.94
+Coffee & Tea,2,Coffee & Tea item 4,Vendor C,12.77
+Coffee & Tea,2,Coffee & Tea item 4,Vendor D,13.35
+Coffee & Tea,2,Coffee & Tea item 5,Vendor A,23.56
+Coffee & Tea,2,Coffee & Tea item 5,Vendor B,23.07
+Coffee & Tea,2,Coffee & Tea item 5,Vendor C,22.47
+Coffee & Tea,2,Coffee & Tea item 5,Vendor D,21.29
+Coffee & Tea,2,Coffee & Tea item 6,Vendor A,20.55
+Coffee & Tea,2,Coffee & Tea item 6,Vendor B,18.8
+Coffee & Tea,2,Coffee & Tea item 6,Vendor C,20.69
+Coffee & Tea,2,Coffee & Tea item 6,Vendor D,18.4
+Snacks,2,Snacks item 1,Vendor A,6.15
+Snacks,2,Snacks item 1,Vendor B,6.12
+Snacks,2,Snacks item 1,Vendor C,6.03
+Snacks,2,Snacks item 1,Vendor D,5.81
+Snacks,2,Snacks item 2,Vendor A,4.27
+Snacks,2,Snacks item 2,Vendor B,4.54
+Snacks,2,Snacks item 2,Vendor C,4.21
+Snacks,2,Snacks item 2,Vendor D,4.27
+Snacks,2,Snacks item 3,Vendor A,9.11
+Snacks,2,Snacks item 3,Vendor B,8.64
+Snacks,2,Snacks item 3,Vendor C,9.09
+Snacks,2,Snacks item 3,Vendor D,9.64
+Snacks,2,Snacks item 4,Vendor A,6.92
+Snacks,2,Snacks item 4,Vendor B,6.81
+Snacks,2,Snacks item 4,Vendor C,7.12
+Snacks,2,Snacks item 4,Vendor D,6.9
+Snacks,2,Snacks item 5,Vendor A,4.5
+Snacks,2,Snacks item 5,Vendor B,4.81
+Snacks,2,Snacks item 5,Vendor C,4.92
+Snacks,2,Snacks item 5,Vendor D,4.75
+Snacks,2,Snacks item 6,Vendor A,7.92
+Snacks,2,Snacks item 6,Vendor B,8.6
+Snacks,2,Snacks item 6,Vendor C,7.91
+Snacks,2,Snacks item 6,Vendor D,8.53
+Fresh Produce,2,Fresh Produce item 1,Vendor A,1.13
+Fresh Produce,2,Fresh Produce item 1,Vendor B,1.16
+Fresh Produce,2,Fresh Produce item 1,Vendor C,1.12
+Fresh Produce,2,Fresh Produce item 1,Vendor D,1.08
+Fresh Produce,2,Fresh Produce item 2,Vendor A,2.48
+Fresh Produce,2,Fresh Produce item 2,Vendor B,2.48
+Fresh Produce,2,Fresh Produce item 2,Vendor C,2.27
+Fresh Produce,2,Fresh Produce item 2,Vendor D,2.32
+Fresh Produce,2,Fresh Produce item 3,Vendor A,7.96
+Fresh Produce,2,Fresh Produce item 3,Vendor B,7.2
+Fresh Produce,2,Fresh Produce item 3,Vendor C,7.67
+Fresh Produce,2,Fresh Produce item 3,Vendor D,7.4
+Fresh Produce,2,Fresh Produce item 4,Vendor A,1.71
+Fresh Produce,2,Fresh Produce item 4,Vendor B,1.67
+Fresh Produce,2,Fresh Produce item 4,Vendor C,1.61
+Fresh Produce,2,Fresh Produce item 4,Vendor D,1.72
+Fresh Produce,2,Fresh Produce item 5,Vendor A,3.48
+Fresh Produce,2,Fresh Produce item 5,Vendor B,3.49
+Fresh Produce,2,Fresh Produce item 5,Vendor C,3.45
+Fresh Produce,2,Fresh Produce item 5,Vendor D,3.73
+Fresh Produce,2,Fresh Produce item 6,Vendor A,3.82
+Fresh Produce,2,Fresh Produce item 6,Vendor B,3.72
+Fresh Produce,2,Fresh Produce item 6,Vendor C,3.65
+Fresh Produce,2,Fresh Produce item 6,Vendor D,3.81
+Menswear,3,Menswear item 1,Vendor A,51.14
+Menswear,3,Menswear item 1,Vendor B,55.18
+Menswear,3,Menswear item 1,Vendor C,51.32
+Menswear,3,Menswear item 1,Vendor D,56.94
+Menswear,3,Menswear item 2,Vendor A,115.69
+Menswear,3,Menswear item 2,Vendor B,111.45
+Menswear,3,Menswear item 2,Vendor C,123.65
+Menswear,3,Menswear item 2,Vendor D,113.82
+Menswear,3,Menswear item 3,Vendor A,116.19
+Menswear,3,Menswear item 3,Vendor B,121.9
+Menswear,3,Menswear item 3,Vendor C,121.74
+Menswear,3,Menswear item 3,Vendor D,111.64
+Menswear,3,Menswear item 4,Vendor A,49.68
+Menswear,3,Menswear item 4,Vendor B,48.29
+Menswear,3,Menswear item 4,Vendor C,52.68
+Menswear,3,Menswear item 4,Vendor D,48.35
+Menswear,3,Menswear item 5,Vendor A,38.29
+Menswear,3,Menswear item 5,Vendor B,38.14
+Menswear,3,Menswear item 5,Vendor C,41.3
+Menswear,3,Menswear item 5,Vendor D,38.38
+Menswear,3,Menswear item 6,Vendor A,73.42
+Menswear,3,Menswear item 6,Vendor B,79.75
+Menswear,3,Menswear item 6,Vendor C,79.5
+Menswear,3,Menswear item 6,Vendor D,80.96
+Womenswear,3,Womenswear item 1,Vendor A,22.33
+Womenswear,3,Womenswear item 1,Vendor B,22.48
+Womenswear,3,Womenswear item 1,Vendor C,21.46
+Womenswear,3,Womenswear item 1,Vendor D,22.38
+Womenswear,3,Womenswear item 2,Vendor A,55.83
+Womenswear,3,Womenswear item 2,Vendor B,57.6
+Womenswear,3,Womenswear item 2,Vendor C,57.43
+Womenswear,3,Womenswear item 2,Vendor D,54.15
+Womenswear,3,Womenswear item 3,Vendor A,49.94
+Womenswear,3,Womenswear item 3,Vendor B,45.86
+Womenswear,3,Womenswear item 3,Vendor C,47.21
+Womenswear,3,Womenswear item 3,Vendor D,46.9
+Womenswear,3,Womenswear item 4,Vendor A,60.86
+Womenswear,3,Womenswear item 4,Vendor B,57.82
+Womenswear,3,Womenswear item 4,Vendor C,60.36
+Womenswear,3,Womenswear item 4,Vendor D,61.86
+Womenswear,3,Womenswear item 5,Vendor A,120.91
+Womenswear,3,Womenswear item 5,Vendor B,117.14
+Womenswear,3,Womenswear item 5,Vendor C,117.89
+Womenswear,3,Womenswear item 5,Vendor D,116.56
+Womenswear,3,Womenswear item 6,Vendor A,32.56
+Womenswear,3,Womenswear item 6,Vendor B,32.87
+Womenswear,3,Womenswear item 6,Vendor C,35.11
+Womenswear,3,Womenswear item 6,Vendor D,34.35
+Footwear,3,Footwear item 1,Vendor A,168.07
+Footwear,3,Footwear item 1,Vendor B,162.04
+Footwear,3,Footwear item 1,Vendor C,169.67
+Footwear,3,Footwear item 1,Vendor D,172.21
+Footwear,3,Footwear item 2,Vendor A,173.31
+Footwear,3,Footwear item 2,Vendor B,184.75
+Footwear,3,Footwear item 2,Vendor C,189.01
+Footwear,3,Footwear item 2,Vendor D,176.82
+Footwear,3,Footwear item 3,Vendor A,103.02
+Footwear,3,Footwear item 3,Vendor B,110.34
+Footwear,3,Footwear item 3,Vendor C,102.34
+Footwear,3,Footwear item 3,Vendor D,111.76
+Footwear,3,Footwear item 4,Vendor A,149.03
+Footwear,3,Footwear item 4,Vendor B,149.28
+Footwear,3,Footwear item 4,Vendor C,135.92
+Footwear,3,Footwear item 4,Vendor D,149.8
+Footwear,3,Footwear item 5,Vendor A,143.26
+Footwear,3,Footwear item 5,Vendor B,142.49
+Footwear,3,Footwear item 5,Vendor C,135.64
+Footwear,3,Footwear item 5,Vendor D,141.79
+Footwear,3,Footwear item 6,Vendor A,63.33
+Footwear,3,Footwear item 6,Vendor B,61.21
+Footwear,3,Footwear item 6,Vendor C,62.19
+Footwear,3,Footwear item 6,Vendor D,60.28
