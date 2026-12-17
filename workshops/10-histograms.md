@@ -1,6 +1,7 @@
 # Workshop 10: Histograms
 
 **Goal:** show how many customers placed 1 order, 2 orders, 3 orders and so on, with the most profitable at the top of each column.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation

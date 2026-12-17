@@ -1,6 +1,7 @@
 # Workshop 9: Scatter plots and motion
 
 **Goal:** see every product's sales and profit at once, then play it through time.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation

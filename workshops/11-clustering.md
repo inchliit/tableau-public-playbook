@@ -1,6 +1,7 @@
 # Workshop 11: Clustering
 
 **Goal:** let Tableau sort countries into groups with similar populations and travel spending.
+
 **Use:** `data/world_tourism.csv` (a new workbook)
 
 ## The situation

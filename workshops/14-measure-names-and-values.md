@@ -1,6 +1,7 @@
 # Workshop 14: Measure Names and Values
 
 **Goal:** show several measures in one coloured table, each with its own colour scale.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation

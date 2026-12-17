@@ -1,6 +1,7 @@
 # Workshop 1: Your first view
 
 **Goal:** compare three customer segments across product categories and years in one chart.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation

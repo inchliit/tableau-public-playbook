@@ -1,6 +1,7 @@
 # Workshop 12: Trends and forecasts
 
 **Goal:** show monthly sales with a trend line, a forecast and an average line.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation

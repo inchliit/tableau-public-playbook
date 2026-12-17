@@ -1,6 +1,7 @@
 # Workshop 7: Calculated fields
 
 **Goal:** set a different sales goal for strong states and for new ones, and show it next to actual sales.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation

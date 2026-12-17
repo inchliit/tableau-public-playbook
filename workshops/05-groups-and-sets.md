@@ -1,6 +1,7 @@
 # Workshop 5: Groups and sets
 
 **Goal:** treat three small product lines as one, then highlight the best and worst sellers.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation

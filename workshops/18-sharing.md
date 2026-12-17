@@ -1,6 +1,7 @@
 # Workshop 18: Sharing your work
 
 **Goal:** get your work to people who don't use Tableau.
+
 **Use:** `workshop-17.twbx`, the file you saved in [Workshop 17](17-dashboard.md)
 
 ## The situation

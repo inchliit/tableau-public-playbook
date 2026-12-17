@@ -1,6 +1,7 @@
 # Workshop 16: Parameters
 
 **Goal:** build one chart that can show nine different views, chosen by the reader.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation

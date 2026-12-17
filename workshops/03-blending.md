@@ -1,6 +1,7 @@
 # Workshop 3: Blending
 
 **Goal:** link two separate files on a field that has a different name in each.
+
 **Use:** `data/product_catalog.csv` and `data/vendor_prices.csv` (a new workbook)
 
 ## The situation

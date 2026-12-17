@@ -1,6 +1,7 @@
 # Workshop 6: Titles, captions and tooltips
 
 **Goal:** turn a working chart into one a stranger can understand.
+
 **Use:** `workshop-05.twbx`, the file you saved in [Workshop 5](05-groups-and-sets.md)
 
 ## The situation

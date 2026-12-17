@@ -1,6 +1,7 @@
 # Workshop 2: Joins
 
 **Goal:** combine three sheets of one Excel file to see profit, manager and returns for each state.
+
 **Use:** the Superstore Excel file (a new workbook, not the starter)
 
 ## The situation

@@ -1,6 +1,7 @@
 # Workshop 4: Filtering
 
 **Goal:** list only the customers who sent back at least half of their orders.
+
 **Use:** the Superstore Excel file (a new workbook)
 
 ## The situation

@@ -1,6 +1,7 @@
 # Workshop 17: Dashboard
 
 **Goal:** put three charts on one page, so that clicking one filters the others.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation
@@ -54,6 +55,7 @@ The picture uses a fixed size and leaves out the dashboard title.
 2. In the South region, which sub-category has the lowest sales?
 
 **Hint for question 1:** on `Region and State Analysis`, choose **Analysis > Totals > Add All Subtotals**.
+
 **Hint for question 2:** on the dashboard, click the word **South** in the detail chart.
 
 ## Good to know

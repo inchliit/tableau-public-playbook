@@ -1,6 +1,7 @@
 # Workshop 13: Pie charts on a map
 
 **Goal:** put a small pie chart on every state to show who buys there.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation
@@ -29,6 +30,7 @@ The pies in the picture are at the default size, before step 8.
 2. What is the profit ratio for the Corporate segment in New York?
 
 **Hint for question 1:** on a new sheet, put State on Rows and Sales on Columns, then use Percent of Total and sort.
+
 **Hint for question 2:** drag Profit Ratio to **Tooltip** in the pie section, then hover over New York.
 
 ## Good to know

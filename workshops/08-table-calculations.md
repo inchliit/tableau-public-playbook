@@ -1,6 +1,7 @@
 # Workshop 8: Table calculations
 
 **Goal:** compare each quarter with two averages: its own year's, and all years'.
+
 **Use:** `superstore-starter.twbx`
 
 ## The situation
